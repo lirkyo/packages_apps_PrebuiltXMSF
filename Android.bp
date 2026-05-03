@@ -1,0 +1,30 @@
+android_app_import {
+    name: "PrebuiltXMSF",
+    apk: "xmsf-prebuilt.apk",
+    presigned: false, 
+    preprocessed: false,
+    privileged: true,
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    system_ext_specific: true,
+    required: [
+        "hiddenapi-whitelist-com.xiaomi.xmsf.xml",
+        "privapp-permissions-MiPushFramework.xml"
+    ],
+}
+
+prebuilt_etc {
+    name: "hiddenapi-whitelist-com.xiaomi.xmsf.xml",
+    src: "hiddenapi-whitelist-com.xiaomi.xmsf.xml",
+    system_ext_specific: true,
+    relative_install_path: "permissions",
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-MiPushFramework.xml",
+    src: "privapp-permissions-MiPushFramework.xml",
+    system_ext_specific: true,
+    relative_install_path: "sysconfig",
+}
