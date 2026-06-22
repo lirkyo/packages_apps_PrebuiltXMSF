@@ -1,6 +1,6 @@
 android_app_import {
     name: "PrebuiltXMSF",
-    apk: "xmsf-prebuilt.apk",
+    apk: "xmsf.apk",
     presigned: false, 
     preprocessed: false,
     privileged: true,
@@ -13,6 +13,7 @@ android_app_import {
         "hiddenapi-whitelist-com.xiaomi.xmsf.xml",
         "privapp-permissions-MiPushFramework.xml"
     ],
+    optional_uses_libs: ["androidx.window.extensions","androidx.window.sidecar"],
 }
 
 prebuilt_etc {
